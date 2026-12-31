@@ -1,5 +1,7 @@
 # When the same WordPress language pack changes
 
+[Release 1.0.0](https://github.com/PhilippGoetzinger/translation-timing/releases/tag/v1.0.0) · [Original archive · 10.5281/zenodo.25570544](https://doi.org/10.5281/zenodo.25570544)
+
 A plugin can keep its version number while translators keep working. If you download the right version months later, can you still tell how much of the interface was translated a week after release?
 
 **About one in five apparent improvements disappeared** when we checked the language pack available at the time. This held in two separate samples of WordPress plugins.
