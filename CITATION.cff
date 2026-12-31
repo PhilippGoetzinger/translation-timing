@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+type: dataset
+message: "Please cite the archived dataset and code on Zenodo."
+title: 'Replication data and code for "How Later Downloads Change Measured Translation Gains in WordPress Plugins"'
+authors:
+  - family-names: Goetzinger
+    given-names: Philipp
+version: "1"
+date-released: 2026-12-23
+doi: 10.5281/zenodo.25570544
+license: CC-BY-4.0
+url: https://zenodo.org/records/25570544
+repository-code: https://github.com/PhilippGoetzinger/translation-timing

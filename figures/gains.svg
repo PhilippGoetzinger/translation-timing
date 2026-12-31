@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="246" viewBox="0 0 1000 246" role="img" aria-labelledby="title desc">
+  <title id="title">Which apparent translation gains survive a check of the dated file?</title>
+  <desc id="desc">Each dot represents one apparent gain. Nine of 44 in sample A and 16 of 82 in sample B are absent at the historical cutoff.</desc>
+  <rect width="1000" height="246" rx="12" fill="#f3f6f7"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#17303b">
+    <text x="30" y="39" font-size="21" font-weight="bold">Apparent translation gains</text>
+    <circle cx="392" cy="32" r="5" fill="#b2492a"/>
+    <text x="406" y="38" font-size="17">Absent at day seven</text>
+    <circle cx="636" cy="32" r="5" fill="#34747d"/>
+    <text x="650" y="38" font-size="17">Present at day seven</text>
+    <path d="M30 62H970 M30 151H970" stroke="#cddadc"/>
+    <g id="sample-A">
+      <text x="30" y="107" font-size="18" font-weight="bold">Sample A</text>
+      <text x="30" y="130" font-size="16" fill="#445f6a">One locale</text>
+      <circle cx="162.00" cy="108" r="3.15" fill="#b2492a"/>
+      <circle cx="170.15" cy="108" r="3.15" fill="#b2492a"/>
+      <circle cx="178.30" cy="108" r="3.15" fill="#b2492a"/>
+      <circle cx="186.45" cy="108" r="3.15" fill="#b2492a"/>
+      <circle cx="194.60" cy="108" r="3.15" fill="#b2492a"/>
+      <circle cx="202.75" cy="108" r="3.15" fill="#b2492a"/>
+      <circle cx="210.90" cy="108" r="3.15" fill="#b2492a"/>
+      <circle cx="219.05" cy="108" r="3.15" fill="#b2492a"/>
+      <circle cx="227.20" cy="108" r="3.15" fill="#b2492a"/>
+      <circle cx="235.35" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="243.50" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="251.65" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="259.80" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="267.95" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="276.10" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="284.25" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="292.40" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="300.55" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="308.70" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="316.85" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="325.00" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="333.15" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="341.30" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="349.45" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="357.60" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="365.75" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="373.90" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="382.05" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="390.20" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="398.35" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="406.50" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="414.65" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="422.80" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="430.95" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="439.10" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="447.25" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="455.40" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="463.55" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="471.70" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="479.85" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="488.00" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="496.15" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="504.30" cy="108" r="3.15" fill="#34747d"/>
+      <circle cx="512.45" cy="108" r="3.15" fill="#34747d"/>
+      <text x="967" y="107" font-size="23" text-anchor="end" fill="#9c391e" font-weight="bold">20.5%</text>
+      <text x="967" y="130" font-size="16" text-anchor="end">9 of 44</text>
+    </g>
+    <g id="sample-B">
+      <text x="30" y="195" font-size="18" font-weight="bold">Sample B</text>
+      <text x="30" y="218" font-size="16" fill="#445f6a">Two locales</text>
+      <circle cx="162.00" cy="196" r="3.15" fill="#b2492a"/>
+      <circle cx="170.15" cy="196" r="3.15" fill="#b2492a"/>
+      <circle cx="178.30" cy="196" r="3.15" fill="#b2492a"/>
+      <circle cx="186.45" cy="196" r="3.15" fill="#b2492a"/>
+      <circle cx="194.60" cy="196" r="3.15" fill="#b2492a"/>
+      <circle cx="202.75" cy="196" r="3.15" fill="#b2492a"/>
+      <circle cx="210.90" cy="196" r="3.15" fill="#b2492a"/>
+      <circle cx="219.05" cy="196" r="3.15" fill="#b2492a"/>
+      <circle cx="227.20" cy="196" r="3.15" fill="#b2492a"/>
+      <circle cx="235.35" cy="196" r="3.15" fill="#b2492a"/>
+      <circle cx="243.50" cy="196" r="3.15" fill="#b2492a"/>
+      <circle cx="251.65" cy="196" r="3.15" fill="#b2492a"/>
+      <circle cx="259.80" cy="196" r="3.15" fill="#b2492a"/>
+      <circle cx="267.95" cy="196" r="3.15" fill="#b2492a"/>
+      <circle cx="276.10" cy="196" r="3.15" fill="#b2492a"/>
+      <circle cx="284.25" cy="196" r="3.15" fill="#b2492a"/>
+      <circle cx="292.40" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="300.55" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="308.70" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="316.85" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="325.00" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="333.15" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="341.30" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="349.45" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="357.60" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="365.75" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="373.90" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="382.05" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="390.20" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="398.35" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="406.50" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="414.65" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="422.80" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="430.95" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="439.10" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="447.25" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="455.40" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="463.55" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="471.70" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="479.85" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="488.00" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="496.15" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="504.30" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="512.45" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="520.60" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="528.75" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="536.90" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="545.05" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="553.20" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="561.35" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="569.50" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="577.65" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="585.80" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="593.95" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="602.10" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="610.25" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="618.40" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="626.55" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="634.70" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="642.85" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="651.00" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="659.15" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="667.30" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="675.45" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="683.60" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="691.75" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="699.90" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="708.05" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="716.20" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="724.35" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="732.50" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="740.65" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="748.80" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="756.95" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="765.10" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="773.25" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="781.40" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="789.55" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="797.70" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="805.85" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="814.00" cy="196" r="3.15" fill="#34747d"/>
+      <circle cx="822.15" cy="196" r="3.15" fill="#34747d"/>
+      <text x="967" y="195" font-size="23" text-anchor="end" fill="#9c391e" font-weight="bold">19.5%</text>
+      <text x="967" y="218" font-size="16" text-anchor="end">16 of 82</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+sample,window,source,plugins,locales,key_locale_pairs,targets,baseline_hits,endpoint_hits,baseline_sum,endpoint_sum
+B,earlier,dated,119,2,119302,108,77025,77275,84.2227503896,84.7072946821
+B,earlier,download,119,2,119302,108,77025,77278,84.2227503896,84.7114556618
+B,later,dated,119,2,127734,225,85756,86868,84.2483223517,85.5803187562
+B,later,download,119,2,127734,225,85756,87076,84.2483223517,86.2371377531

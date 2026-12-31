@@ -1,0 +1,2 @@
+sample,seed,resamples,lower,upper,bins_per_point,weighted_seed
+A,2026122116,9999,0.025,0.975,10000,2026122116

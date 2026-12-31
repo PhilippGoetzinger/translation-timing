@@ -1,0 +1,39 @@
+name: Verify the archived results
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: replication
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the archive
+        run: sha256sum --strict --check SHA256SUMS
+      - name: Install NumPy
+        run: |
+          python -m pip install --only-binary=:all: -r requirements.txt
+      - name: Verify the synthetic example and the two samples
+        run: |
+          python -B example.py
+          python -B guard.py
+          python -B reproduce.py
+      - name: Verify string extraction with PHP and GNU gettext
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends gettext php-cli
+          python -B extract.py

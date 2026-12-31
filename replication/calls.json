@@ -1,0 +1,83 @@
+{
+  "calls": {
+    "__": [
+      1,
+      null,
+      null
+    ],
+    "_e": [
+      1,
+      null,
+      null
+    ],
+    "_x": [
+      2,
+      1,
+      null
+    ],
+    "_ex": [
+      2,
+      1,
+      null
+    ],
+    "esc_attr__": [
+      1,
+      null,
+      null
+    ],
+    "esc_html__": [
+      1,
+      null,
+      null
+    ],
+    "esc_attr_e": [
+      1,
+      null,
+      null
+    ],
+    "esc_html_e": [
+      1,
+      null,
+      null
+    ],
+    "esc_attr_x": [
+      2,
+      1,
+      null
+    ],
+    "esc_html_x": [
+      2,
+      1,
+      null
+    ],
+    "_n": [
+      3,
+      null,
+      1
+    ],
+    "_nx": [
+      4,
+      3,
+      1
+    ],
+    "_n_noop": [
+      2,
+      null,
+      1
+    ],
+    "_nx_noop": [
+      3,
+      2,
+      1
+    ]
+  },
+  "ignore": [
+    "vendor",
+    "node_modules",
+    "tests",
+    "test",
+    "build/vendor",
+    ".git",
+    ".svn"
+  ]
+}

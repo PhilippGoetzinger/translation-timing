@@ -1,0 +1,5 @@
+sample,window,role,assignments,po_changes,mo_changes,content_changes,coverage_set_changes
+A,earlier,baseline,138,0,0,0,0
+A,earlier,target,67,5,5,5,2
+A,later,baseline,138,2,2,2,2
+A,later,target,115,15,15,15,9
