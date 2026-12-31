@@ -36,4 +36,13 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends gettext php-cli
+          # The published extractor uses php -n. Ubuntu ships the tokenizer as a shared module.
+          if ! php -n -r 'exit(function_exists("token_get_all") ? 0 : 1);'; then
+            php -n -d extension=tokenizer.so -r 'exit(function_exists("token_get_all") ? 0 : 1);'
+            mkdir -p "$RUNNER_TEMP/cli"
+            printf '%s\n' '#!/bin/sh' 'exec /usr/bin/php -d extension=tokenizer.so "$@"' > "$RUNNER_TEMP/cli/php"
+            chmod +x "$RUNNER_TEMP/cli/php"
+            export PATH="$RUNNER_TEMP/cli:$PATH"
+          fi
+          php -n -r 'exit(function_exists("token_get_all") ? 0 : 1);'
           python -B extract.py
